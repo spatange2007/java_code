@@ -1,4 +1,4 @@
-class main {
+class info{
  public static void main(String[] args){
 int age = 20;
 double marks = 7.11;
