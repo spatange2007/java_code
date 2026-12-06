@@ -1,6 +1,6 @@
 class info{
  public static void main(String[] args){
-int age = 20;
+int age = 19;
 double marks = 7.11;
 String name = "Shravani";
 System.out.println("Name:" + name);
